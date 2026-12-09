@@ -5,6 +5,7 @@
 #SAHORY SHERLYN MONI AGUSTIN :)
 #PAULINA MARISOL HERRERA MIRANDA
 #LESLIE ABIGAIL SEDEÑO ESPINOSA <3
+#ADRIANA CIPRIANO CRUZ :3
 import mysql.connector # type: ignore
 import tkinter as tk
 from tkinter import messagebox
